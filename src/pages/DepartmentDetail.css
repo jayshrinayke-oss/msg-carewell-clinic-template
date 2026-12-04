@@ -1,0 +1,201 @@
+
+
+ /*  DEPARTMENTS PAGE */
+
+.departments-page {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 30px;
+  color: #334155;
+}
+
+.departments-page h1 {
+  text-align: center;
+  color: #0f766e;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.departments-page > p {
+  text-align: center;
+  color: #64748b;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+.departments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.department-card {
+  background: white;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.department-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.department-card h2 {
+  color: #0f766e;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.department-card p {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.department-card a {
+  display: inline-block;
+  background: #0f766e;
+  color: white;
+  text-decoration: none;
+  padding: 11px 18px;
+  border-radius: 7px;
+}
+
+.department-card a:hover {
+  background: #115e59;
+}
+
+
+/* DEPARTMENT DETAIL PAGE */
+  
+
+.department-detail {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 30px;
+  color: #334155;
+}
+
+.department-detail h1 {
+  color: #0f766e;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.department-detail h2 {
+  color: #0f766e;
+  margin: 30px 0 15px;
+}
+
+.department-detail p {
+  line-height: 1.7;
+  margin: 10px 0;
+}
+
+.department-detail ul {
+  padding-left: 25px;
+  line-height: 2;
+}
+
+
+/* Doctor Card */
+
+.department-doctor-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin: 20px 0;
+}
+
+.department-doctor-image {
+  flex: 0 0 240px;
+}
+
+.department-doctor-image img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.department-doctor-info {
+  flex: 1;
+}
+
+.department-doctor-info h3 {
+  color: #0f766e;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.department-doctor-info p {
+  margin: 10px 0;
+}
+
+
+/* Department Detail Links */
+
+.department-detail a {
+  display: inline-block;
+  background: #0f766e;
+  color: white;
+  text-decoration: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  margin: 12px 10px 0 0;
+}
+
+.department-detail a:hover {
+  background: #115e59;
+}
+
+
+
+  /* RESPONSIVE DESIGN*/
+
+@media (max-width: 900px) {
+  .departments-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .departments-page {
+    padding: 18px;
+  }
+
+  .departments-page h1,
+  .department-detail h1 {
+    font-size: 28px;
+  }
+
+  .departments-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .department-detail {
+    padding: 18px;
+  }
+
+  .department-doctor-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .department-doctor-image {
+    width: 100%;
+    flex-basis: auto;
+  }
+
+  .department-doctor-image img {
+    width: 100%;
+    max-width: 280px;
+  }
+}
