@@ -53,11 +53,6 @@ git clone https://github.com/jayshrinayke-oss/msg-carewell-clinic-template.git
 cd msg-carewell-clinic-template
 ```
 
-If your React application is inside `carewell-app`, run:
-
-```bash
-cd carewell-app
-```
 
 ### 3. Install dependencies
 
